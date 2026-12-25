@@ -1,0 +1,1 @@
+`tinyshakespeare.txt` is about 40,000 lines from Shakespeare's plays, collected by Andrej Karpathy for his char-rnn project. It was downloaded unchanged from https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt. The plays are in the public domain.

@@ -1,0 +1,17 @@
+full model                 seed 0  val 1.891
+full model                 seed 1  val 1.863
+full model                 seed 2  val 1.864
+one head                   seed 0  val 1.865
+one head                   seed 1  val 1.863
+one head                   seed 2  val 1.873
+no division by sqrt(d_k)   seed 0  val 2.499
+no division by sqrt(d_k)   seed 1  val 2.590
+no division by sqrt(d_k)   seed 2  val 2.480
+no positional encoding     seed 0  val 1.986
+no positional encoding     seed 1  val 1.962
+no positional encoding     seed 2  val 1.965
+
+full model                 mean 1.873  lowest 1.863  highest 1.891
+one head                   mean 1.867  lowest 1.863  highest 1.873
+no division by sqrt(d_k)   mean 2.523  lowest 2.480  highest 2.590
+no positional encoding     mean 1.971  lowest 1.962  highest 1.986
